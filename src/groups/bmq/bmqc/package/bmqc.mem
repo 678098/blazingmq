@@ -6,4 +6,5 @@ bmqc_monitoredqueue_bdlccsingleproducerqueue
 bmqc_multiqueuethreadpool
 bmqc_orderedhashmap
 bmqc_orderedhashmapwithhistory
+bmqc_probingorderedhashmap
 bmqc_twokeyhashmap
